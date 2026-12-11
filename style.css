@@ -1,0 +1,300 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: #0f172a;
+    padding: 20px 8%;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* MENU */
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Efeito ao clicar */
+
+nav a:active {
+    color: #facc15;
+}
+
+/* Indicador de foco pelo teclado */
+
+nav a:focus-visible {
+    outline: 3px solid #facc15;
+    outline-offset: 6px;
+    border-radius: 3px;
+}
+
+
+/* BANNER PRINCIPAL */
+
+.banner {
+    min-height: 400px;
+
+    background-color: #1e3a8a;
+
+    background-image: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e40af,
+        #0284c7
+    );
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.banner-conteudo {
+    max-width: 750px;
+}
+
+.destaque {
+    color: #7dd3fc;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.banner h1 {
+    font-size: 38px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.banner p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+
+/* BOTÃO */
+
+.botao {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #0f172a;
+
+    padding: 12px 25px;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.botao:active {
+    background-color: #facc15;
+}
+
+.botao:focus-visible {
+    outline: 3px solid #facc15;
+    outline-offset: 5px;
+}
+
+
+/* SEÇÕES */
+
+.secao {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.secao h2 {
+    font-size: 30px;
+    color: #0f172a;
+    margin-bottom: 25px;
+}
+
+.secao p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+
+/* SOBRE */
+
+.sobre {
+    background-color: #ffffff;
+}
+
+
+/* PROJETOS */
+
+.projetos {
+    background-color: #e2e8f0;
+}
+
+.descricao {
+    color: #475569;
+}
+
+.projetos-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.projeto-card {
+    background-color: #ffffff;
+
+    width: 300px;
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.projeto-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.projeto-card h3 {
+    color: #0284c7;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.projeto-card p {
+    font-size: 15px;
+}
+
+.projeto-card span {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1e40af;
+
+    padding: 5px 12px;
+    border-radius: 20px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* CONTATO */
+
+.contato {
+    background-color: #ffffff;
+}
+
+.mensagem-final {
+    color: #0284c7;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background-color: #0f172a;
+    color: #ffffff;
+
+    text-align: center;
+    padding: 25px;
+
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner h1 {
+        font-size: 28px;
+    }
+
+    .banner p {
+        font-size: 16px;
+    }
+
+    .secao {
+        padding: 50px 7%;
+    }
+
+    .projeto-card {
+        width: 100%;
+    }
+
+}
